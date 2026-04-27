@@ -1,0 +1,495 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Affiliate Tracking Products",
+    "Affiliate Tracking Customers",
+    "Affiliate Tracking Orders",
+    "Affiliate Tracking Payments",
+    "Affiliate Tracking Return Requests"
+  ],
+  "departments": [
+    "Store Admin",
+    "Cashier",
+    "Sales Manager",
+    "Inventory Clerk"
+  ],
+  "records": [
+    {
+      "title": "Affiliate Tracking Catalog Product",
+      "description": "Product Code: ATP-2026-0001 | Name: Aarav Sharma | Category: Affiliate Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Affiliate Tracking Discount Campaign",
+      "description": "Product Code: ATP-2026-0002 | Name: Diya Patel | Category: Affiliate Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Affiliate Tracking Delivery Request",
+      "description": "Product Code: ATP-2026-0003 | Name: Rohan Mehta | Category: Affiliate Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Affiliate Tracking POS Order",
+      "description": "Product Code: ATP-2026-0004 | Name: Ananya Rao | Category: Affiliate Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Affiliate Tracking Catalog Product",
+      "description": "Product Code: ATP-2026-0005 | Name: Kabir Singh | Category: Affiliate Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Affiliate Tracking Discount Campaign",
+      "description": "Product Code: ATP-2026-0006 | Name: Isha Nair | Category: Affiliate Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Affiliate Tracking Delivery Request",
+      "description": "Product Code: ATP-2026-0007 | Name: Arjun Verma | Category: Affiliate Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Affiliate Tracking POS Order",
+      "description": "Product Code: ATP-2026-0008 | Name: Meera Iyer | Category: Affiliate Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Affiliate Tracking Catalog Product",
+      "description": "Product Code: ATP-2026-0009 | Name: Vivaan Joshi | Category: Affiliate Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Affiliate Tracking Discount Campaign",
+      "description": "Product Code: ATP-2026-0010 | Name: Sara Khan | Category: Affiliate Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Process Order",
+      "amount": 100,
+      "note": "Process Order for affiliate tracking with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Handle Return",
+      "amount": 200,
+      "note": "Handle Return for affiliate tracking with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Update Store Offer",
+      "amount": 300,
+      "note": "Update Store Offer for affiliate tracking with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "AffiliateTrackingProduct",
+      "plural": "Affiliate Tracking Products",
+      "route": "/affiliate-tracking-products",
+      "seed": [
+        {
+          "productCode": "ATP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Affiliate Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "sku": "ATP-2026-0001",
+          "price": 1250,
+          "stock": 14,
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "productCode": "ATP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Affiliate Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "sku": "ATP-2026-0002",
+          "price": 2500,
+          "stock": 21,
+          "title": "Affiliate Tracking Discount Campaign"
+        },
+        {
+          "productCode": "ATP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Affiliate Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "sku": "ATP-2026-0003",
+          "price": 3750,
+          "stock": 28,
+          "title": "Affiliate Tracking Delivery Request"
+        },
+        {
+          "productCode": "ATP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Affiliate Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "sku": "ATP-2026-0004",
+          "price": 5000,
+          "stock": 35,
+          "title": "Affiliate Tracking POS Order"
+        },
+        {
+          "productCode": "ATP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Affiliate Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "sku": "ATP-2026-0005",
+          "price": 6250,
+          "stock": 42,
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "productCode": "ATP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Affiliate Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "sku": "ATP-2026-0006",
+          "price": 7500,
+          "stock": 49,
+          "title": "Affiliate Tracking Discount Campaign"
+        },
+        {
+          "productCode": "ATP-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Affiliate Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "sku": "ATP-2026-0007",
+          "price": 8750,
+          "stock": 56,
+          "title": "Affiliate Tracking Delivery Request"
+        },
+        {
+          "productCode": "ATP-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Affiliate Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "sku": "ATP-2026-0008",
+          "price": 10000,
+          "stock": 63,
+          "title": "Affiliate Tracking POS Order"
+        },
+        {
+          "productCode": "ATP-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Affiliate Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "sku": "ATP-2026-0009",
+          "price": 11250,
+          "stock": 70,
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "productCode": "ATP-2026-0010",
+          "name": "Sara Khan",
+          "category": "Affiliate Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "sku": "ATP-2026-0010",
+          "price": 12500,
+          "stock": 77,
+          "title": "Affiliate Tracking Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "AffiliateTrackingCustomer",
+      "plural": "Affiliate Tracking Customers",
+      "route": "/affiliate-tracking-customers",
+      "seed": [
+        {
+          "customerCode": "ATC-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Affiliate Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "phone": "+91 9800000000",
+          "loyaltyPoints": "Northstar Operations Affiliate Tracking Customer 1",
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "customerCode": "ATC-2026-0002",
+          "name": "Diya Patel",
+          "category": "Affiliate Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "phone": "+91 9800013791",
+          "loyaltyPoints": "Greenfield Services Affiliate Tracking Customer 2",
+          "title": "Affiliate Tracking Discount Campaign"
+        },
+        {
+          "customerCode": "ATC-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Affiliate Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "phone": "+91 9800027582",
+          "loyaltyPoints": "BluePeak Solutions Affiliate Tracking Customer 3",
+          "title": "Affiliate Tracking Delivery Request"
+        },
+        {
+          "customerCode": "ATC-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Affiliate Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "phone": "+91 9800041373",
+          "loyaltyPoints": "MetroCare Group Affiliate Tracking Customer 4",
+          "title": "Affiliate Tracking POS Order"
+        },
+        {
+          "customerCode": "ATC-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Affiliate Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "phone": "+91 9800055164",
+          "loyaltyPoints": "Sunrise Associates Affiliate Tracking Customer 5",
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "customerCode": "ATC-2026-0006",
+          "name": "Isha Nair",
+          "category": "Affiliate Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "phone": "+91 9800068955",
+          "loyaltyPoints": "Vertex Admin Office Affiliate Tracking Customer 6",
+          "title": "Affiliate Tracking Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "AffiliateTrackingOrder",
+      "plural": "Affiliate Tracking Orders",
+      "route": "/affiliate-tracking-orders",
+      "seed": [
+        {
+          "orderCode": "ATO-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Affiliate Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "orderNo": "ATO-2026-0001",
+          "orderDate": "2026-05-01",
+          "orderValue": 1250,
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "orderCode": "ATO-2026-0002",
+          "name": "Diya Patel",
+          "category": "Affiliate Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "orderNo": "ATO-2026-0002",
+          "orderDate": "2026-05-02",
+          "orderValue": 2500,
+          "title": "Affiliate Tracking Discount Campaign"
+        },
+        {
+          "orderCode": "ATO-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Affiliate Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "orderNo": "ATO-2026-0003",
+          "orderDate": "2026-05-03",
+          "orderValue": 3750,
+          "title": "Affiliate Tracking Delivery Request"
+        },
+        {
+          "orderCode": "ATO-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Affiliate Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "orderNo": "ATO-2026-0004",
+          "orderDate": "2026-05-04",
+          "orderValue": 5000,
+          "title": "Affiliate Tracking POS Order"
+        },
+        {
+          "orderCode": "ATO-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Affiliate Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "orderNo": "ATO-2026-0005",
+          "orderDate": "2026-05-05",
+          "orderValue": 6250,
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "orderCode": "ATO-2026-0006",
+          "name": "Isha Nair",
+          "category": "Affiliate Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "orderNo": "ATO-2026-0006",
+          "orderDate": "2026-05-06",
+          "orderValue": 7500,
+          "title": "Affiliate Tracking Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "AffiliateTrackingPayment",
+      "plural": "Affiliate Tracking Payments",
+      "route": "/affiliate-tracking-payments",
+      "seed": [
+        {
+          "paymentCode": "ATP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Affiliate Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "paymentNo": "ATP-2026-0001",
+          "paymentMethod": "Pending",
+          "paymentStatus": "Active",
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "paymentCode": "ATP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Affiliate Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "paymentNo": "ATP-2026-0002",
+          "paymentMethod": "Approved",
+          "paymentStatus": "Pending Review",
+          "title": "Affiliate Tracking Discount Campaign"
+        },
+        {
+          "paymentCode": "ATP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Affiliate Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "paymentNo": "ATP-2026-0003",
+          "paymentMethod": "Closed",
+          "paymentStatus": "Approved",
+          "title": "Affiliate Tracking Delivery Request"
+        },
+        {
+          "paymentCode": "ATP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Affiliate Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "paymentNo": "ATP-2026-0004",
+          "paymentMethod": "Active",
+          "paymentStatus": "In Progress",
+          "title": "Affiliate Tracking POS Order"
+        },
+        {
+          "paymentCode": "ATP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Affiliate Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "paymentNo": "ATP-2026-0005",
+          "paymentMethod": "Pending",
+          "paymentStatus": "Closed",
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "paymentCode": "ATP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Affiliate Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "paymentNo": "ATP-2026-0006",
+          "paymentMethod": "Approved",
+          "paymentStatus": "Escalated",
+          "title": "Affiliate Tracking Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "AffiliateTrackingReturnRequest",
+      "plural": "Affiliate Tracking Return Requests",
+      "route": "/affiliate-tracking-return-requests",
+      "seed": [
+        {
+          "returnRequestCode": "ATRR-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Affiliate Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "returnNo": "ATRR-2026-0001",
+          "reason": "Northstar Operations Affiliate Tracking Return Request 1",
+          "refundAmount": 1250,
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "returnRequestCode": "ATRR-2026-0002",
+          "name": "Diya Patel",
+          "category": "Affiliate Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "returnNo": "ATRR-2026-0002",
+          "reason": "Greenfield Services Affiliate Tracking Return Request 2",
+          "refundAmount": 2500,
+          "title": "Affiliate Tracking Discount Campaign"
+        },
+        {
+          "returnRequestCode": "ATRR-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Affiliate Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "returnNo": "ATRR-2026-0003",
+          "reason": "BluePeak Solutions Affiliate Tracking Return Request 3",
+          "refundAmount": 3750,
+          "title": "Affiliate Tracking Delivery Request"
+        },
+        {
+          "returnRequestCode": "ATRR-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Affiliate Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "returnNo": "ATRR-2026-0004",
+          "reason": "MetroCare Group Affiliate Tracking Return Request 4",
+          "refundAmount": 5000,
+          "title": "Affiliate Tracking POS Order"
+        },
+        {
+          "returnRequestCode": "ATRR-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Affiliate Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "returnNo": "ATRR-2026-0005",
+          "reason": "Sunrise Associates Affiliate Tracking Return Request 5",
+          "refundAmount": 6250,
+          "title": "Affiliate Tracking Catalog Product"
+        },
+        {
+          "returnRequestCode": "ATRR-2026-0006",
+          "name": "Isha Nair",
+          "category": "Affiliate Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "returnNo": "ATRR-2026-0006",
+          "reason": "Vertex Admin Office Affiliate Tracking Return Request 6",
+          "refundAmount": 7500,
+          "title": "Affiliate Tracking Discount Campaign"
+        }
+      ]
+    }
+  ]
+}
